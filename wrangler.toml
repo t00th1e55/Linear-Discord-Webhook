@@ -1,0 +1,8 @@
+name = "linear-discord-webhook"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+# These are set via wrangler secret put in setup phase
+# LINEAR_WEBHOOK_SECRET = ""
+# DISCORD_WEBHOOK_URL = ""
